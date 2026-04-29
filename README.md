@@ -6,4 +6,4 @@
 
 ### Mis hobbies
 Hacer cosas con pasion y profundo entendimiento de todas las cosas que hago, me gusta el deporte, los videojuegos y cosas varias.
-And when they gotta know about something
+And when they gotta know about ghghg
